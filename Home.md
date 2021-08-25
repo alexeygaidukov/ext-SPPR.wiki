@@ -25,7 +25,6 @@
 Расширение предназначено для 1С:СППР версии 2.0.2.
 Для корректной работы расширения необходимо отключить безопасный режим.
 
-См. описание [установки и настройки расширения](/Описание-расширения-1С:СППР-для-отправки-уведомлений/Установка-и-настройка-расширения)
 
 ## Внесенные изменения в СППР на скриншотах
 ![История изменений](https://dev.azure.com/alexeygaidukov/23ca54fb-03e9-4ca1-9a9a-2be8ff94e0fa/_apis/git/repositories/27384b1c-5d0c-4eaa-8e15-83ac9ef2e89e/Items?path=%2F.attachments%2F%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F%D0%98%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B9-9a9ff6fb-a450-42c0-8825-26c64204bc10.jpg&download=false&resolveLfs=true&%24format=octetStream&api-version=5.0-preview.1&sanitize=true&versionDescriptor.version=wikiMaster)
